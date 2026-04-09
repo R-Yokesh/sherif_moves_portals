@@ -1,0 +1,251 @@
+/* ===== WRAPPER ===== */
+.ptf-wrapper {
+  background: #FBFBFB;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.ptf-container {
+  width: 1000px;
+  max-width: 100%;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+}
+
+/* ===== TITLE ===== */
+.ptf-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  color: #f97316;
+  /* margin-bottom: 10px; */
+  margin: 0;
+}
+
+.ptf-subtitle {
+  text-align: center;
+  font-size: 15px;
+  color: #606060;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* ===== CARD ===== */
+.ptf-card {
+  background: #fff7ed;
+  padding: 28px;
+  border-radius: 16px;
+}
+
+/* ===== BATCH ===== */
+.ptf-selected-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.ptf-batch-box {
+  background: #FFFFFF;
+  padding: 18px 20px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.ptf-batch-box h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.ptf-batch-box p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.ptf-level {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.ptf-seats {
+  background: #ffffff;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.ptf-dot {
+  width: 8px;
+  height: 8px;
+  background: #ef4444;
+  border-radius: 50%;
+}
+
+/* ===== GRID ===== */
+.ptf-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 28px;
+  margin-bottom: 30px;
+}
+
+.ptf-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.ptf-field label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.ptf-field input,
+.ptf-field select {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  background: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.ptf-field input:focus,
+.ptf-field select:focus {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+}
+
+.ptf-fee-box {
+  background: #ffffff;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-weight: 600;
+}
+
+/* ===== FOOTER ===== */
+.ptf-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ptf-total {
+  font-size: 15px;
+}
+
+.ptf-total span {
+  color: #f97316;
+  font-weight: 700;
+  margin-left: 6px;
+}
+
+.ptf-pay-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border: 2px solid #f97316;
+  color: #f97316;
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ptf-pay-btn img {
+  width: 14px;
+}
+
+.ptf-pay-btn:hover {
+  background: #f97316;
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(249, 115, 22, 0.25);
+}
+
+.ptf-pay-btn:hover img {
+  filter: brightness(0) invert(1);
+}
+
+/* Loading spinner for button */
+.ptf-pay-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 160px;
+}
+
+.ptf-pay-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.ptf-pay-btn-loading {
+  pointer-events: none;
+}
+
+.ptf-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #ffffff;
+  animation: ptf-spin 0.8s linear infinite;
+  display: inline-block;
+}
+
+@keyframes ptf-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Optional: Add a slight overlay effect when processing */
+.ptf-card.processing {
+  position: relative;
+}
+
+.ptf-card.processing::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 16px;
+  pointer-events: none;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .ptf-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ptf-footer {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-end;
+  }
+
+  .ptf-pay-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

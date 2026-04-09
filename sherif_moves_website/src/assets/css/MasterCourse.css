@@ -1,0 +1,151 @@
+.masc-wrapper {
+  width: 100%;
+  background-color: #ffdcca;
+}
+
+.masc-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 34px 34px 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+height: 60vh;
+}
+
+/* Images */
+.masc-images {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+}
+
+.masc-img {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ddd;
+}
+
+.masc-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* First image (top-left) */
+.masc-img-1 {
+  width: 277px;
+  height: 225px;
+}
+
+/* Second image (bottom-right, bigger) */
+.masc-img-2 {
+  position: absolute;
+  left: 70%;
+  top: 80px;
+  width: 277px;
+  height: 225px;
+}
+
+/* Content */
+.masc-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 520px;
+}
+
+.masc-small-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #F97316;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.masc-title {
+  font-size: 18px;
+  font-weight: 400;
+  color: #0F0F0F;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.masc-desc {
+  font-size: 16px;
+  color: #606060;
+  line-height: 1.6;
+  margin: 4px 0 10px 0;
+}
+
+/* Button */
+.masc-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffffff;
+  color: #f97316;
+  border: 2px solid #f97316;
+  padding: 8px 16px 8px 20px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+.masc-btn:hover {
+  background-color: #f97316;
+  color: #ffffff;
+}
+
+.masc-btn:hover .masc-btn-icon {
+  filter: brightness(0) invert(1);
+}
+
+.masc-btn-icon {
+  width: 13px;
+  height: 13px;
+  transition: filter 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .masc-container {
+    grid-template-columns: 1fr;
+  }
+
+  .masc-images {
+    margin-bottom: 30px;
+  }
+
+  .masc-img-2 {
+    left: 120px;
+    top: 70px;
+  }
+}
+
+@media (max-width: 480px) {
+  .masc-container {
+    padding: 40px 20px;
+  }
+
+  .masc-title {
+    font-size: 22px;
+  }
+
+  .masc-img-1 {
+    width: 180px;
+    height: 130px;
+  }
+
+  .masc-img-2 {
+    width: 220px;
+    height: 170px;
+    left: 90px;
+    top: 60px;
+  }
+}

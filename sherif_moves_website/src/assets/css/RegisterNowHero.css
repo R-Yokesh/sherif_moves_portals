@@ -1,0 +1,185 @@
+/* ===== HERO SECTION ===== */
+.rnh-hero {
+  position: relative;
+  background: #ffdcca;
+  height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* ===== INNER FADED CIRCLE ===== */
+.rnh-inner {
+  position: relative;
+  width: 520px;
+  height: 520px;
+  background: #ff55011a;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+/* ===== TEXT ===== */
+.rnh-title {
+  font-size: 42px;
+  font-weight: 600;
+  color: #0f0f0f;
+  margin-bottom: 12px;
+  text-align: center;
+  margin: 0 0 12px 0
+}
+
+.rnh-subtitle {
+  font-size: 18px;
+  color: #0f0f0f;
+  max-width: 500px;
+  text-align: center;
+  line-height: 1.6;
+  margin: 0 auto;
+}
+
+/* ===== OUTLINE CIRCLES ===== */
+.rnh-circle {
+  position: absolute;
+  border: 3px solid #f97316;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+/* LEFT SIDE CIRCLES */
+.rnh-left-circle-1 {
+  width: 40px;
+  height: 40px;
+  top: 45px;
+  left: 140px;
+}
+
+.rnh-left-circle-2 {
+  width: 20px;
+  height: 20px;
+  top: 65%;
+  left: 75px;
+}
+
+/* RIGHT SIDE CIRCLES */
+.rnh-right-circle-1 {
+  width: 40px;
+  height: 40px;
+  top: 45px;
+  right: 140px;
+}
+
+.rnh-right-circle-2 {
+  width: 20px;
+  height: 20px;
+  top: 60%;
+  right: 75px;
+}
+
+/* ===== FILLED DOTS ===== */
+.rnh-dot {
+  position: absolute;
+  background: #f97316;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+/* LEFT SIDE DOTS */
+.rnh-left-dot-1 {
+  width: 16px;
+  height: 16px;
+  top: 40px;
+  left: 28%;
+}
+
+.rnh-left-dot-2 {
+  width: 32px;
+  height: 32px;
+  bottom: 65px;
+  left: 25%;
+}
+
+/* RIGHT SIDE DOTS */
+.rnh-right-dot-1 {
+  width: 16px;
+  height: 16px;
+  top: 45px;
+  right: 26%;
+}
+
+.rnh-right-dot-2 {
+  width: 32px;
+  height: 32px;
+  bottom: 70px;
+  right: 25%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .rnh-inner {
+    width: 400px;
+    height: 400px;
+  }
+
+  .rnh-title {
+    font-size: 32px;
+  }
+
+  .rnh-subtitle {
+    font-size: 14px;
+    max-width: 300px;
+  }
+
+  /* Adjust decorations for mobile */
+  .rnh-left-circle-1 {
+    width: 35px;
+    height: 35px;
+    left: 60px;
+  }
+
+  .rnh-left-circle-2 {
+    width: 20px;
+    height: 20px;
+    left: 120px;
+  }
+
+  .rnh-right-circle-1 {
+    width: 35px;
+    height: 35px;
+    right: 60px;
+  }
+
+  .rnh-right-circle-2 {
+    width: 20px;
+    height: 20px;
+    right: 120px;
+  }
+
+  .rnh-left-dot-1 {
+    width: 14px;
+    height: 14px;
+    left: 160px;
+  }
+
+  .rnh-left-dot-2 {
+    width: 28px;
+    height: 28px;
+    left: 120px;
+  }
+
+  .rnh-right-dot-1 {
+    width: 16px;
+    height: 16px;
+    right: 160px;
+  }
+
+  .rnh-right-dot-2 {
+    width: 32px;
+    height: 32px;
+    right: 130px;
+  }
+}

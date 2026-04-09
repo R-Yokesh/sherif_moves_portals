@@ -1,0 +1,137 @@
+.header-custom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  /* position: sticky; */
+  top: 0;
+  z-index: 100;
+}
+
+.dashboard-title {
+  font-size: 22px;
+  color: #F97316; 
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Right Side */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Icon wrapper - circular */
+.icon-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.icon-circle:hover {
+  background-color: #F97316;
+  color: #fff;
+  border-color: #F97316;
+}
+
+/* Profile avatar */
+.profile-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #F97316;   /* Avatar color */
+  color: #fff;                 /* Initials text */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  cursor: pointer;
+  position: relative;
+}
+
+/* Dropdown menu */
+.profile-dropdown {
+  position: absolute;
+  right: 0;
+  top: 120%;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  width: 200px;
+  padding: 0.5rem 0;
+  z-index: 1000;
+}
+
+.dropdown-items {
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  font-size: 14px;
+  color: #000;
+}
+
+.dropdown-divider {
+  border: none;
+  height: 1px;
+  background-color: #e5e7eb;
+  margin: 4px 0;
+}
+
+.dropdown-signout {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 8px 16px;
+  font-size: 14px;
+  color: #000;
+  background-color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dropdown-signout:hover {
+  background-color: #F97316;
+}
+
+.dropdown-profile {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 8px 16px;
+  font-size: 14px;
+  color: #000;
+  background-color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dropdown-profile:hover {
+  background-color: #F97316;
+}
+
+/* Small devices */
+@media (max-width: 480px) {
+  .dashboard-title {
+    font-size: 18px;
+  }
+  .icon-circle, .profile-avatar {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+}

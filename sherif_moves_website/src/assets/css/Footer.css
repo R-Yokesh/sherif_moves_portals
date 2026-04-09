@@ -1,0 +1,253 @@
+.ftr-wrapper {
+  background: #ffffff;
+  padding: 40px 0;
+    border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+}
+
+/* Main Container */
+.ftr-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  background: #ffffff;
+
+  padding: 40px 34px;
+  display: flex;
+  gap: 40px;
+}
+
+/* LEFT – 40% */
+.ftr-left {
+  width: 40%;
+}
+
+.ftr-logo {
+  height: 80px;
+  margin-bottom: 20px;
+}
+
+.ftr-tagline {
+  color: #f97316;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.ftr-location {
+  font-size: 14px;
+  color: #000000;
+}
+
+/* RIGHT – 60% */
+.ftr-right {
+  width: 60%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.ftr-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.ftr-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #f97316;
+  margin-bottom: 12px;
+}
+
+/* Lists */
+.ftr-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ftr-list li {
+  font-size: 14px;
+  color: #000000;
+  margin-bottom: 8px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.ftr-list a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.ftr-list a:hover {
+  color: #F97316;
+}
+
+
+.ftr-list li:hover {
+  color: #f97316;
+}
+
+/* Contact */
+.ftr-text {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.ftr-contact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* Icons – black */
+.ftr-icon {
+  color: #000000;
+  font-size: 18px;
+}
+
+/* Follow Us title */
+.ftr-follow {
+  font-size: 14px;
+  font-weight: 600;
+  color: #f97316;
+  margin: 10px 0 6px;
+}
+
+/* Bottom copyright */
+.ftr-bottom {
+  text-align: center;
+  font-size: 13px;
+  color: #606060;
+  margin-top: 20px;
+}
+
+
+/* =========================
+   TABLET (<=1024px)
+========================= */
+@media (max-width: 1024px) {
+  .ftr-container {
+    flex-direction: column;
+    gap: 32px;
+    padding: 32px 24px;
+  }
+
+  .ftr-left,
+  .ftr-right {
+    width: 100%;
+  }
+
+  .ftr-right {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+
+  .ftr-logo {
+    height: 70px;
+  }
+}
+
+/* =========================
+   MOBILE L (<=768px)
+========================= */
+@media (max-width: 768px) {
+  .ftr-wrapper {
+    padding: 32px 0;
+  }
+
+  .ftr-container {
+    padding: 28px 20px;
+    gap: 28px;
+  }
+
+  .ftr-right {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .ftr-title {
+    font-size: 14px;
+  }
+
+  .ftr-list li,
+  .ftr-text,
+  .ftr-contact {
+    font-size: 13.5px;
+  }
+
+  .ftr-logo {
+    height: 65px;
+  }
+}
+
+/* =========================
+   MOBILE M (<=480px)
+========================= */
+@media (max-width: 480px) {
+  .ftr-container {
+    padding: 24px 16px;
+    gap: 24px;
+  }
+
+  .ftr-logo {
+    height: 58px;
+  }
+
+  .ftr-tagline {
+    font-size: 14px;
+  }
+
+  .ftr-location {
+    font-size: 13px;
+  }
+
+  .ftr-title {
+    font-size: 13.5px;
+  }
+
+  .ftr-list li {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  .ftr-contact {
+    font-size: 13px;
+  }
+
+  .ftr-icon {
+    font-size: 16px;
+  }
+
+  .ftr-bottom {
+    font-size: 12px;
+  }
+}
+
+/* =========================
+   MOBILE S (<=360px)
+========================= */
+@media (max-width: 360px) {
+  .ftr-container {
+    padding: 20px 14px;
+  }
+
+  .ftr-logo {
+    height: 52px;
+  }
+
+  .ftr-tagline {
+    font-size: 13px;
+  }
+
+  .ftr-title {
+    font-size: 13px;
+  }
+
+  .ftr-list li,
+  .ftr-contact {
+    font-size: 12.5px;
+  }
+}

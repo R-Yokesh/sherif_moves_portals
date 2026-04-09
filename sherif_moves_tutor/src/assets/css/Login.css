@@ -1,0 +1,189 @@
+/* ================= GLOBAL ================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.lgn-wrapper {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  background: #FFF7ED;
+  font-family: "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.lgn-left {
+  width: 50%;
+  height: 100vh;
+}
+
+.lgn-left-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ================= RIGHT SIDE ================= */
+
+.lgn-right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ================= LOGO (OUTSIDE CARD) ================= */
+
+.lgn-logo {
+  width: 90px;
+  margin-bottom: 30px;
+}
+
+/* ================= CARD ================= */
+
+.lgn-card {
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= TITLE ================= */
+
+.lgn-title {
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  color: #F97316;
+  margin-bottom: 6px;
+}
+
+.lgn-subtitle {
+  font-size: 16px;
+  text-align: center;
+  color: #606060;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+/* ================= FORM ================= */
+
+.lgn-field {
+  margin-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+}
+
+.lgn-field label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+/* ================= INPUT ================= */
+
+.lgn-input {
+  width: 100%;
+  height: 48px;
+  padding: 0 45px 0 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s ease;
+  background: #fff;
+}
+
+.lgn-input:focus {
+  border-color: #f97316;
+}
+
+/* ================= PASSWORD WRAP ================= */
+
+.lgn-password-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.lgn-eye {
+  position: absolute;
+  right: 14px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: #b0b0b0;
+}
+
+.lgn-eye svg {
+  font-size: 20px;
+}
+
+/* ================= BUTTON ================= */
+
+.lgn-btn {
+  width: 100%;
+  height: 48px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  background: #d6d6d6;
+  color: #6b6b6b;
+  cursor: not-allowed;
+  transition: 0.3s ease;
+  margin-top: 30px;
+}
+
+.lgn-btn-active {
+  background: #f97316;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.lgn-btn-active:hover {
+  opacity: 0.9;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .lgn-left {
+    width: 50%;
+  }
+  .lgn-right {
+    width: 50%;
+  }
+}
+
+@media (max-width: 900px) {
+  .lgn-wrapper {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .lgn-left {
+    width: 100%;
+    height: 45vh;
+  }
+
+  .lgn-right {
+    width: 100%;
+    padding: 30px 20px;
+  }
+
+  .lgn-card {
+    max-width: 100%;
+  }
+}

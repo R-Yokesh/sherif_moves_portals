@@ -1,0 +1,149 @@
+.sme-wrapper {
+  /* width: 100%; */
+  background-color: #fff6ec;
+  padding: 34px;
+}
+
+.sme-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  /* padding: 0 34px; */
+}
+
+/* Header */
+.sme-header {
+  text-align: center;
+  max-width: 920px;
+  margin: 0 auto 48px;
+}
+
+.sme-tagline {
+  font-size: 20px;
+  font-weight: 600;
+  color: #f97316;
+  margin-bottom: 14px;
+}
+
+.sme-description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555555;
+}
+
+/* Card */
+.sme-card {
+  display: flex;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Left */
+.sme-card-left {
+  width: 40%;
+  background-color: #f97316;
+  color: #ffffff;
+  padding: 40px 34px;
+  position: relative;
+}
+
+.sme-vertical-text {
+    position: absolute;
+    left: -70px;
+    top: 33%;
+    transform: translateY(-50%) rotate(-90deg);
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    opacity: 0.9;
+    color: #ffffff;
+}
+
+.sme-card-text {
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 450px;
+    margin-left: 35px;
+}
+
+/* Right */
+.sme-card-right {
+  width: 60%;
+}
+
+.sme-card-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Button */
+.sme-btn-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 36px;
+}
+
+.sme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  border: 2px solid #f97316;
+  color: #f97316;
+  padding: 10px 26px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.sme-btn:hover {
+  background: #f97316;
+  color: #ffffff;
+}
+
+.sme-btn:hover .sme-btn-icon-img {
+  filter: brightness(0) invert(1);
+}
+
+.sme-btn-icon-img {
+  width: 14px;
+  height: 14px;
+  transition: filter 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .sme-card {
+    flex-direction: column;
+  }
+
+  .sme-card-left,
+  .sme-card-right {
+    width: 100%;
+  }
+
+  .sme-vertical-text {
+    position: static;
+    transform: none;
+    margin-bottom: 16px;
+    display: block;
+  }
+}
+
+@media (max-width: 480px) {
+  .sme-wrapper {
+    padding: 60px 0;
+  }
+
+  .sme-tagline {
+    font-size: 18px;
+  }
+
+  .sme-description {
+    font-size: 15px;
+  }
+}

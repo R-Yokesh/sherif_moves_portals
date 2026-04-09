@@ -1,0 +1,195 @@
+/* Overlay */
+.esml-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: esml-fadeIn 0.3s ease;
+}
+
+/* Modal Container */
+.esml-container {
+  background: white;
+  border-radius: 24px;
+  padding: 20px;
+  max-width: 400px;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  animation: esml-slideUp 0.4s ease;
+}
+
+/* Close Button */
+.esml-close-btn {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  background: none;
+  border: none;
+  font-size: 32px;
+  color: #999;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  padding: 0;
+  line-height: 1;
+}
+
+.esml-close-btn:hover {
+  color: #666;
+  background-color: #f5f5f5;
+}
+
+/* Content */
+.esml-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Icon Wrapper */
+.esml-icon-wrapper {
+  margin-bottom: 24px;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.esml-success-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Title */
+.esml-title {
+  font-size: 22px;
+  font-weight: 500;
+  color: #1e293b;
+  margin: 0 0 16px 0;
+  line-height: 1.3;
+}
+
+
+/* Message */
+.esml-message {
+  font-size: 16px;
+  color: #606060;
+  margin: 0 0 32px 0;
+  line-height: 1.6;
+  max-width: 360px;
+}
+
+.esml-course-name {
+  font-weight: 600;
+  color: #f97316;
+}
+
+/* Dashboard Button */
+.esml-dashboard-btn {
+  background-color: #f97316;
+  color: white;
+  border: none;
+  border-radius: 40px;
+  padding: 14px 42px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.3);
+  letter-spacing: 0.3px;
+  width: fit-content;
+}
+
+.esml-dashboard-btn:hover {
+  background-color: #ea580c;
+  /* transform: translateY(-2px); */
+  box-shadow: 0 6px 16px rgba(249, 115, 22, 0.4);
+}
+
+.esml-dashboard-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(249, 115, 22, 0.3);
+}
+
+/* Animations */
+@keyframes esml-fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes esml-slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes esml-scaleIn {
+  from {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+  .esml-container {
+    padding: 32px 24px;
+    width: 95%;
+  }
+
+  .esml-title {
+    font-size: 24px;
+  }
+
+  .esml-message {
+    font-size: 16px;
+  }
+
+  .esml-dashboard-btn {
+    padding: 12px 36px;
+    font-size: 16px;
+  }
+
+  .esml-icon-wrapper {
+    width: 100px;
+    height: 100px;
+  }
+
+  .esml-checkmark {
+    font-size: 40px;
+  }
+}
+
+/* Optional: Dark overlay for better modal focus */
+.esml-overlay {
+  backdrop-filter: blur(4px);
+}

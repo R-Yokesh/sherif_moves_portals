@@ -1,0 +1,282 @@
+/* ===== WRAPPER ===== */
+
+.cet-wrapper {
+  background: #fbfbfb;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.cet-container {
+  width: 1000px;
+  max-width: 100%;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+}
+
+/* ===== TITLE ===== */
+
+.cet-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  color: #f97316;
+  margin: 0;
+}
+
+.cet-subtitle {
+  text-align: center;
+  font-size: 15px;
+  color: #606060;
+  margin: 10px auto 30px;
+  max-width: 620px;
+  line-height: 1.6;
+}
+
+/* ===== CARD ===== */
+
+.cet-card {
+  background: #FFF7ED;
+  padding: 28px;
+  border-radius: 16px;
+}
+
+/* ===== FIELD ===== */
+
+.cet-field {
+  margin-bottom: 20px;
+}
+
+.cet-field label {
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.cet-field label span {
+  color: red;
+}
+
+/* ===== MOBILE ===== */
+
+.cet-mobile-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.cet-mobile-input {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 10px 12px;
+  flex: 1;
+}
+
+.cet-mobile-input input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  width: 100%;
+}
+
+.cet-code {
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+.cet-verified {
+  color: #16a34a;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ===== GRID ===== */
+
+.cet-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 28px;
+}
+
+/* ===== BATCH ===== */
+
+.cet-batch-box {
+  background: #ffffff;
+  padding: 18px 20px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cet-batch-box h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.cet-batch-box p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.cet-level {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+/* seats */
+
+.cet-seats {
+  background: #ffffff;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.cet-dot {
+  width: 8px;
+  height: 8px;
+  background: #ef4444;
+  border-radius: 50%;
+}
+
+/* ===== INPUT ===== */
+
+.cet-field input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  width: 100%;
+}
+
+/* ===== FOOTER ===== */
+
+.cet-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+}
+
+.cet-confirm-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border: 2px solid #f97316;
+  color: #f97316;
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cet-confirm-btn img {
+  width: 14px;
+}
+
+.cet-confirm-btn:hover {
+  background: #f97316;
+  color: white;
+}
+
+.cet-confirm-btn:hover img {
+  filter: brightness(0) invert(1);
+}
+
+.cet-fees-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.cet-fee-amount {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.cet-fee-status {
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* ✅ STATUS COLORS */
+.cet-fee-status.paid {
+  color: #0f9d58;
+  background: #e6f4ea;
+}
+
+.cet-fee-status.pending {
+  color: #d93025;
+  background: #fdecea;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/* MOBILE L */
+@media (max-width: 768px) {
+
+  .cet-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cet-footer {
+    justify-content: center;
+  }
+
+  .cet-confirm-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+}
+
+/* MOBILE M */
+@media (max-width: 425px) {
+
+  .cet-title {
+    font-size: 26px;
+  }
+
+  .cet-subtitle {
+    font-size: 14px;
+  }
+
+  .cet-card {
+    padding: 20px;
+  }
+
+}
+
+/* MOBILE S */
+@media (max-width: 375px) {
+
+  .cet-container {
+    padding: 20px;
+  }
+
+  .cet-mobile-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}

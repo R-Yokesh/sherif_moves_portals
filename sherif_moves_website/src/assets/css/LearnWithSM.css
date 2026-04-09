@@ -1,0 +1,148 @@
+.lwsm-section {
+  background: #fff6ee;
+  padding: 20px 34px 80px;;
+}
+
+.lwsm-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.lwsm-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  color: #ff7733;
+  margin-bottom: 10px;
+}
+
+.lwsm-subtitle {
+  text-align: center;
+  max-width: 1024px;
+  margin: 0 auto 40px;
+  color: #606060;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.lwsm-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+/* Card */
+.lwsm-card {
+  position: relative;
+  background: #fff;
+  border: 2px solid #FF9763;
+  border-radius: 14px;
+  padding: 24px 24px 65px 24px;
+  overflow: hidden;
+}
+
+
+.lwsm-card {
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.lwsm-card:hover {
+  background-color: #FF9763;
+  /* transform: translateY(-4px); */
+}
+
+
+.lwsm-card:hover .lwsm-card-title,
+.lwsm-card:hover .lwsm-card-desc {
+  color: #ffffff;
+}
+
+
+.lwsm-card:hover {
+  border-color: #FF9763;
+}
+
+
+
+.lwsm-card-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.lwsm-card-desc {
+font-size: 14px;
+    color: #606060;
+    line-height: 1.6;
+    width: 75%;
+    margin: 0;
+}
+
+/* Ellipse */
+.lwsm-ellipse-outer {
+    position: absolute;
+    right: -45px;
+    bottom: -50px;
+    width: 200px;
+    height: 200px;
+    background: #ff7733;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lwsm-ellipse-inner {
+  width: 150px;
+  height: 150px;
+  background: #ff9763; /* inner circle */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lwsm-card-icon {
+    width: 80px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .lwsm-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lwsm-title {
+    font-size: 26px;
+  }
+
+  .lwsm-subtitle {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .lwsm-card {
+    padding: 20px 20px 70px 20px;
+  }
+
+  .lwsm-ellipse-outer {
+    width: 120px;
+    height: 120px;
+    bottom: -40px;
+    right: -35px;
+  }
+
+  .lwsm-ellipse-inner {
+    width: 80px;
+    height: 80px;
+  }
+
+  .lwsm-card-icon {
+    width: 40px;
+    height: 40px;
+  }
+}

@@ -1,0 +1,178 @@
+.lgn-wrapper {
+  width: 100%;
+  height: 100vh;
+  background: #FFFDFA;
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  overflow: hidden;
+}
+
+/* ================= LEFT IMAGE ================= */
+
+.lgn-left {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+}
+
+.lgn-left-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* ================= RIGHT FORM ================= */
+
+.lgn-right {
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lgn-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+/* Center logo */
+.lgn-logo {
+  width: 60px;
+  margin: 0 auto 20px auto;
+  display: block;
+}
+
+.lgn-title {
+  color: #f97316;
+  font-size: 30px;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.lgn-subtitle {
+  color: #606060;
+  margin-bottom: 24px;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* Form */
+.lgn-form {
+  width: 100%;
+}
+
+.lgn-field {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.lgn-field label {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #0F0F0F;
+}
+
+/* Inputs */
+.lgn-input {
+  width: 100%;
+  padding: 12px 44px 12px 14px;
+  border-radius: 25px;
+  border: 1px solid #E2E2E2;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.lgn-input:focus {
+  border-color: #f97316;
+}
+
+/* Password wrap */
+.lgn-password-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.lgn-eye {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #B0B0B0;
+  display: flex;
+  align-items: center;
+}
+
+/* Forgot */
+.lgn-forgot {
+  text-align: right;
+  font-size: 13px;
+  color: #0070D3;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+/* Button */
+.lgn-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  cursor: not-allowed;
+  background: #C5C5C5;
+  color: #606060;
+  transition: 0.3s;
+  margin-top: 30px;
+}
+
+.lgn-btn-active {
+  background: #f97316;
+  color: #fff;
+  cursor: pointer;
+}
+
+.lgn-btn-active:hover {
+  opacity: 0.9;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .lgn-wrapper {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .lgn-left {
+    width: 100%;
+    height: 40vh;
+  }
+
+  .lgn-right {
+    width: 100%;
+    padding: 20px 0;
+  }
+
+  .lgn-left-img {
+    max-height: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .lgn-title {
+    font-size: 24px;
+  }
+
+  .lgn-card {
+    padding: 16px;
+  }
+}

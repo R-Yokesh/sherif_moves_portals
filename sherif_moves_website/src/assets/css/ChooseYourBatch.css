@@ -1,0 +1,161 @@
+/* Wrapper */
+.cyb-wrapper {
+  background-color: #FFF7ED;
+  padding: 20px 34px 60px;
+}
+
+/* Container */
+.cyb-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Title */
+.cyb-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #F97316;
+  margin-bottom: 6px;
+}
+
+.cyb-subtitle {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+/* Card */
+.cyb-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* Image */
+.cyb-image-wrapper {
+  margin-bottom: 24px;
+}
+
+.cyb-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Form Layout */
+.cyb-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Label */
+.cyb-label {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.cyb-label span {
+  color: red;
+}
+
+/* Options */
+.cyb-options {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* Option Card */
+.cyb-option {
+  border: 2px solid #F97316;
+  border-radius: 30px;
+  padding: 12px 30px;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.25s ease;
+}
+
+.cyb-option:hover {
+  background: #FFF1E6;
+}
+
+.cyb-option.active {
+  background: #F97316;
+  color: #fff;
+}
+
+/* Hide default radio */
+.cyb-option input {
+  display: none;
+}
+
+/* Error */
+.cyb-error {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #ff3b30;
+  text-align: center;
+}
+
+/* Buttons */
+.cyb-buttons {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.cyb-btn-cancel {
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: 1.5px solid #FF2525;
+  background: transparent;
+  color: #FF2525;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.cyb-btn-submit {
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: none;
+  background-color: #F97316;
+  color: #ffffff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cyb-btn-submit:hover {
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .cyb-image {
+    height: 200px;
+  }
+
+  .cyb-options {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .cyb-option {
+    justify-content: center;
+    width: 200px;
+  }
+
+}

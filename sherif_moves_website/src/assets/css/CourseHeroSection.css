@@ -1,0 +1,123 @@
+.chs-wrapper {
+  width: 100%;
+  background-color: #fff7ed;
+}
+
+.chs-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 34px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Left side */
+.chs-left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.chs-badge {
+  font-size: 18px;
+  font-weight: 500;
+  color: #0F0F0F;
+}
+
+.chs-title {
+  font-size: 40px;
+  font-weight: 600;
+  color: #F97316;
+  margin: 0;
+}
+
+.chs-subtitle {
+  font-size: 17px;
+  color: #606060;
+  line-height: 1.7;
+  max-width: 520px;
+  margin: 0;
+}
+
+/* Button (same style as ReachOut) */
+.chs-btn {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ffffff;
+  color: #f97316;
+  border: 2px solid #f97316;
+  padding: 10px 18px 10px 22px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  width: fit-content;
+}
+
+.chs-btn:hover {
+  background-color: #f97316;
+  color: #ffffff;
+}
+
+.chs-btn:hover .chs-btn-icon-img {
+  filter: brightness(0) invert(1);
+}
+
+.chs-btn-icon-img {
+  width: 14px;
+  height: 14px;
+  transition: filter 0.3s ease;
+}
+
+/* Right side image */
+.chs-right {
+  display: flex;
+  justify-content: center;
+}
+
+.chs-image {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border-radius: 24px;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .chs-container {
+    grid-template-columns: 1fr;
+  }
+
+  .chs-title {
+    font-size: 32px;
+  }
+
+  .chs-subtitle {
+    font-size: 15px;
+  }
+
+  .chs-right {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .chs-container {
+    padding: 40px 20px;
+  }
+
+  .chs-title {
+    font-size: 28px;
+  }
+
+  .chs-subtitle {
+    font-size: 14px;
+  }
+}

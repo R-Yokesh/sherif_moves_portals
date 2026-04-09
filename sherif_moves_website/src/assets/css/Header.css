@@ -1,0 +1,134 @@
+.hdr-wrapper {
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+}
+
+.hdr-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 34px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.hdr-logo img {
+  height: 48px;
+}
+
+/* Desktop Nav */
+.hdr-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.hdr-nav-link {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #0f0f0f;
+  text-decoration: none;
+  position: relative;
+}
+
+.hdr-nav-link:hover {
+  color: #f97316;
+}
+
+.hdr-nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #f97316;
+}
+
+/* Right */
+.hdr-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Login */
+.hdr-login-btn {
+  background: #f97316;
+  color: #fff;
+  border: none;
+  padding: 10px 26px;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hdr-login-btn:hover {
+  background: #ea6a0f;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+/* Visibility helpers */
+.desktop-only {
+  display: inline-flex;
+}
+
+.mobile-only {
+  display: none;
+}
+
+/* Mobile / Tablet */
+@media (max-width: 900px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .desktop-only {
+    display: none;
+  }
+
+  .mobile-only {
+    display: inline-flex;
+  }
+
+  .hdr-container {
+    padding: 0 20px;
+  }
+
+  .hdr-logo img {
+    height: 42px;
+  }
+}
+
+/* Drawer links */
+.mobile-nav-link {
+  display: block;
+  padding: 14px 18px;
+  font-size: 16px;
+  color: #0f0f0f;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.mobile-nav-link:hover {
+  background: rgba(249, 115, 22, 0.08);
+  color: #f97316;
+}
+
+.mobile-nav-link.active {
+  color: #f97316;
+  font-weight: 600;
+}

@@ -1,0 +1,283 @@
+/* ===== WRAPPER ===== */
+.erf-wrapper {
+  background: #fbfbfb;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.erf-container {
+  background: #ffffff;
+  width: 1000px;
+  max-width: 100%;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* ===== TITLE & SUBTITLE ===== */
+.erf-title {
+  text-align: center;
+  font-size: 32px;
+  color: #f97316;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+}
+
+.erf-subtitle {
+  text-align: center;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 32px 0;
+}
+
+/* ===== FORM CARD ===== */
+.erf-form-card {
+  background: #fff7ed;
+  padding: 32px;
+  border-radius: 16px;
+}
+
+/* ===== GRID + ROW SPACING ===== */
+.erf-grid {
+  display: grid;
+  gap: 24px 32px;
+}
+
+.erf-grid.three-cols {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.erf-grid.two-cols {
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Added spacing between major row groups */
+.form-row-group {
+  margin-top: 15px;
+}
+
+/* First group doesn't need top margin */
+.form-row-group:first-child {
+  margin-top: 0;
+}
+
+/* Slightly more space before batch info */
+.batch-info-row {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* ===== FIELD ===== */
+.erf-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.erf-field label {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.erf-field label span {
+  color: #ef4444;
+  margin-left: 3px;
+}
+
+/* ===== INPUT / SELECT / DATEPICKER ===== */
+.erf-field input,
+.erf-field select,
+.custom-datepicker {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 15px;
+  background: #ffffff;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.erf-field input:focus,
+.erf-field select:focus,
+.custom-datepicker:focus-within {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.18);
+}
+
+/* Error state */
+.input-error,
+.input-error:focus {
+  border-color: #dc2626 !important;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.15) !important;
+}
+
+.erf-error {
+  color: #dc2626;
+  font-size: 12.5px;
+  margin-top: 6px;
+  margin-bottom: 0;
+  font-weight: 500;
+}
+
+/* ===== INPUT GROUP (OTP) ===== */
+.erf-input-group {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.erf-input-group input {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ===== OTP BUTTON ===== */
+.erf-otp-btn {
+  background: #ffffff;
+  border: 2px solid #f97316;
+  color: #f97316;
+  padding: 0 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+.erf-otp-btn:hover:not(:disabled) {
+  background: #f97316;
+  color: white;
+}
+
+.erf-otp-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  background: #f3f4f6;
+  color: #9ca3af;
+  border-color: #d1d5db;
+}
+
+/* ===== BATCH / BRANCH BOX ===== */
+.erf-batch-box {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+  font-size: 15px;
+  min-height: 50px;
+}
+
+.erf-batch-price {
+  background: #f3f4f6;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #374151;
+}
+
+/* ===== SUBMIT ===== */
+.erf-submit-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 40px;
+}
+
+.erf-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #ffffff;
+  color: #f97316;
+  border: 2.5px solid #f97316;
+  padding: 14px 32px 14px 36px;
+  border-radius: 999px;
+  font-size: 15.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.erf-submit-btn:hover:not(:disabled) {
+  background-color: #f97316;
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(249, 115, 22, 0.25);
+}
+
+.erf-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.erf-btn-icon-img {
+  width: 16px;
+  height: 16px;
+  transition: filter 0.3s ease;
+}
+
+.erf-submit-btn:hover:not(:disabled) .erf-btn-icon-img {
+  filter: brightness(0) invert(1);
+}
+
+/* ============================================= */
+/* RESPONSIVE DESIGN */
+/* ============================================= */
+
+@media (max-width: 1024px) {
+  .erf-grid.three-cols,
+  .erf-grid.two-cols {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .erf-grid.three-cols,
+  .erf-grid.two-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row-group {
+    margin-top: 12px;
+  }
+
+  .batch-info-row {
+    margin-top: 20px;
+    padding-top: 16px;
+  }
+
+  .erf-submit-wrapper {
+    justify-content: center;
+  }
+
+  .erf-submit-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .erf-otp-btn {
+    padding: 0 12px;
+    font-size: 13px;
+  }
+}
+
+/* Datepicker override */
+.custom-datepicker {
+  width: 100% !important;
+  padding: 12px 16px !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 10px !important;
+  font-size: 15px !important;
+}

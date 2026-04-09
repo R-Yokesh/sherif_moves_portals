@@ -1,0 +1,164 @@
+.ooc-wrapper {
+  width: 100%;
+  background-color: #fff7ed;
+}
+
+.ooc-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 34px 80px;
+}
+
+/* Header */
+.ooc-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.ooc-main-title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #F97316;
+  margin: 0 0 8px 0;
+}
+
+.ooc-main-subtitle {
+  font-size: 18px;
+  color: #606060;
+  margin: 0;
+}
+
+.ooc-right-image {
+  display: flex;
+  justify-content: center;
+}
+
+/* Blocks */
+.ooc-block {
+  display: grid;
+  grid-template-columns: 1.1fr 1.1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 70px;
+}
+
+/* Titles */
+.ooc-section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #F97316;
+  margin-bottom: 6px;
+}
+
+.ooc-section-subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  color: #606060;
+  margin-bottom: 20px;
+}
+
+/* Grid cards */
+.ooc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.ooc-card {
+  background: #ffffff;
+  /* border: 1.5px solid #ff9763; */
+  border-left: 2px solid #f97316;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.ooc-card h4 {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  color: #000;
+}
+
+.ooc-card p {
+  font-size: 12px;
+  margin: 0;
+  color: #606060;
+  line-height: 1.5;
+}
+
+/* Button */
+.ooc-btn {
+  display: flex;             
+  align-items: center;
+  justify-content: center;    
+  gap: 8px;
+  background-color: #ffffff;
+  color: #f97316;
+  border: 2px solid #f97316;
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  margin: 0 auto;             
+}
+
+
+.ooc-btn:hover {
+  background-color: #f97316;
+  color: #ffffff;
+}
+
+.ooc-btn:hover .ooc-btn-icon {
+  filter: brightness(0) invert(1);
+}
+
+.ooc-btn-icon {
+  width: 13px;
+  height: 13px;
+  transition: filter 0.3s ease;
+}
+
+/* Images */
+.ooc-image {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Offline layout tweak */
+.ooc-left-image {
+  display: flex;
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .ooc-block {
+    grid-template-columns: 1fr;
+  }
+
+  .ooc-image {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .ooc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .ooc-container {
+    padding: 40px 20px 60px;
+  }
+
+  .ooc-main-title {
+    font-size: 24px;
+  }
+}
